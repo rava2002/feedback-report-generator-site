@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Feedback Report Generator Skill</title>
+  <meta name="description" content="Beginner guide for using the Feedback Report Generator Codex skill to create student feedback analysis reports and calculation annexures.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#home">Feedback Report Generator</a>
+      <nav aria-label="Main navigation">
+        <a href="#outputs">Outputs</a>
+        <a href="#workflow">Workflow</a>
+        <a href="#prompts">Prompts</a>
+        <a href="#install">Install</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Codex skill for college feedback analysis</p>
+          <h1>Create official feedback reports from Excel files.</h1>
+          <p class="lead">
+            Upload a student feedback workbook, choose the department, and generate a Word analysis report plus a detailed Excel calculation annexure.
+          </p>
+          <div class="actions">
+            <a class="button primary" href="assets/feedback-report-generator-skill.zip">Download Skill</a>
+            <a class="button secondary" href="#prompts">Copy Prompt</a>
+          </div>
+        </div>
+        <div class="summary-panel" aria-label="Skill summary">
+          <div class="metric">
+            <span>Input</span>
+            <strong>.xlsx feedback file</strong>
+          </div>
+          <div class="metric">
+            <span>Report</span>
+            <strong>Word document</strong>
+          </div>
+          <div class="metric">
+            <span>Proof</span>
+            <strong>Excel annexure</strong>
+          </div>
+          <div class="metric">
+            <span>Charts</span>
+            <strong>Bar + pie chart</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="outputs" class="section">
+      <div class="wrap">
+        <h2>What It Produces</h2>
+        <div class="output-grid">
+          <article>
+            <h3>Feedback Analysis Report</h3>
+            <p>A Word report with department details, feedback questions, calculation method, graphs, subject-wise analysis, observations, recommendations, and signature section.</p>
+          </article>
+          <article>
+            <h3>Detailed Calculation Annexure</h3>
+            <p>An Excel file with subject summary, question-wise calculations, rating distribution, and formula explanation for checking committee verification.</p>
+          </article>
+          <article>
+            <h3>Department Selection</h3>
+            <p>The skill first reads the workbook and lists all departments found, so the user can choose the correct department before report generation.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="workflow" class="section muted">
+      <div class="wrap">
+        <h2>New User Workflow</h2>
+        <ol class="steps">
+          <li>
+            <span>1</span>
+            <div>
+              <h3>Upload the feedback Excel workbook</h3>
+              <p>The workbook should contain columns such as branch, subject code, subject name, and q1 to q10.</p>
+            </div>
+          </li>
+          <li>
+            <span>2</span>
+            <div>
+              <h3>Ask Codex to use the skill</h3>
+              <p>Codex reads the workbook and shows available departments with feedback entry counts.</p>
+            </div>
+          </li>
+          <li>
+            <span>3</span>
+            <div>
+              <h3>Select the department</h3>
+              <p>Choose Computer Science Engineering, Information Science and Engineering, or any department shown from your workbook.</p>
+            </div>
+          </li>
+          <li>
+            <span>4</span>
+            <div>
+              <h3>Receive the files</h3>
+              <p>Codex generates the Word report and detailed Excel annexure in the workspace.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="prompts" class="section">
+      <div class="wrap split">
+        <div>
+          <h2>Recommended Prompt</h2>
+          <p>Use this prompt after uploading a feedback Excel workbook.</p>
+        </div>
+        <div class="prompt-box">
+          <pre id="promptText">Use feedback-report-generator. Read the uploaded Excel feedback file, show the available departments, ask which department I want, then create the Word feedback analysis report and Excel calculation annexure.</pre>
+          <button id="copyPrompt" type="button">Copy Prompt</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="install" class="section muted">
+      <div class="wrap">
+        <h2>Install The Skill</h2>
+        <div class="install-grid">
+          <div>
+            <h3>Skill Folder</h3>
+            <p>Place the skill folder inside your Codex skills directory:</p>
+            <code>C:\Users\sara\.codex\skills\feedback-report-generator</code>
+          </div>
+          <div>
+            <h3>Skill Package</h3>
+            <p>Download the packaged skill and extract it into your Codex skills folder.</p>
+            <a class="button primary" href="assets/feedback-report-generator-skill.zip">Download Skill ZIP</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>Prepared for student feedback report generation using Codex.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
